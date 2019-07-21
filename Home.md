@@ -1,6 +1,6 @@
-# Welcome to the Web_Toy wiki!
+# Welcome to the Etc wiki!
 
 This page describes the overall and comprehensive aspects of the Web page.
 ***
-* [REST-API](https://github.com/jongwuner/Web_Toy/wiki/REST-API)
-* [GIT](https://github.com/jongwuner/Web_Toy/wiki/About-Git)
+* [REST-API](https://github.com/jongwuner/Etc/wiki/REST-API)
+* [GIT](https://github.com/jongwuner/Etc/wiki/About-Git)
