@@ -1,4 +1,4 @@
-![tecmap](https://github.com/jongwuner/Etc/Hooking/img/TecMap)
+![tecmap](https://github.com/jongwuner/Etc/Hooking/img/TechMap)
 
 # Classification for API hooking methods.
 The API hooking method divides into `a static method` and `a dynamic method` largely depending on an object to be worked on.
